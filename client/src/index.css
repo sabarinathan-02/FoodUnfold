@@ -1,0 +1,66 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #1F4D3A;
+  --color-forest-hover: #173C2D;
+  --color-forest-soft: #E8F0EC;
+  --color-ivory: #F6F1E7;
+  --color-surface: #FFFDF8;
+  --color-surface-muted: #EFE9DC;
+  --color-charcoal: #2B2A27;
+  --color-muted: #6B675E;
+  --color-terracotta: #B5573B;
+  --color-terracotta-soft: #F7EAE5;
+  --color-border-earth: #DED5C2;
+  --color-border-strong: #C9BFA8;
+
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-serif: "Fraunces", ui-serif, Georgia, Cambria, serif;
+}
+
+@layer base {
+  html {
+    background-color: var(--color-ivory);
+    color: var(--color-charcoal);
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background-color: var(--color-ivory);
+    color: var(--color-charcoal);
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+
+  *:focus-visible {
+    outline: 2px solid var(--color-forest);
+    outline-offset: 2px;
+  }
+}
+
+/* Custom subtle scrollbars for horizontal chip rows */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Subtle image loading transition */
+.img-fade {
+  transition: opacity 0.25s ease, transform 0.35s ease;
+}
+
+/* Card surface helper */
+.card-surface {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border-earth);
+}
+
+/* Safe area padding for mobile bottom navigation */
+.pb-safe {
+  padding-bottom: max(0.5rem, env(safe-area-inset-bottom));
+}

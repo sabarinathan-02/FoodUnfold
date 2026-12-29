@@ -1,0 +1,58 @@
+import type { Collection } from '@/types';
+
+export const COLLECTIONS: Collection[] = [
+  {
+    id: 'col-tn-breakfast',
+    slug: 'tamil-nadu-breakfast-favourites',
+    name: 'Tamil Nadu Breakfast Favourites',
+    description: 'Steamed, crisp, and peppery morning classics from Madurai tiffin halls to filter kaapi counters.',
+    coverImage: '/images/foods/masala-dosa.jpg',
+    foodIds: ['masala-dosa', 'plain-dosa', 'idli-sambar', 'ven-pongal', 'medu-vada', 'kuzhi-paniyaram', 'filter-coffee'],
+    tag: 'Morning Rituals',
+  },
+  {
+    id: 'col-sweets',
+    slug: 'sweets-worth-the-trip',
+    name: 'Sweets Worth the Trip',
+    description: 'Chilled temple-town drinks, slow-caramelised festival rings, spongy chhena, and golden ghee squares.',
+    coverImage: '/images/foods/jigarthanda.jpg',
+    foodIds: ['jigarthanda', 'adhirasam', 'mysore-pak', 'rasgulla', 'pazham-pori'],
+    tag: 'Desserts',
+  },
+  {
+    id: 'col-kerala-classics',
+    slug: 'kerala-steamed-and-coastal-classics',
+    name: 'Kerala Steamed & Coastal Classics',
+    description: 'Fragrant coconut milk, lace-edged hoppers, flaky layered parottas, and golden banana fritters.',
+    coverImage: '/images/foods/appam.jpg',
+    foodIds: ['puttu', 'appam', 'fish-moilee', 'malabar-parotta', 'pazham-pori'],
+    tag: 'Coastal',
+  },
+  {
+    id: 'col-spicy-street',
+    slug: 'spicy-street-food',
+    name: 'Spicy Street Food',
+    description: 'Hot cast-iron tavas, crunchy spiced bowls, buttered pav, and late-evening plates packed with bold heat.',
+    coverImage: '/images/foods/kothu-parotta.jpg',
+    foodIds: ['kothu-parotta', 'kalakki', 'misal-pav', 'vada-pav', 'pani-puri', 'pav-bhaji', 'chole-bhature'],
+    tag: 'After Dark',
+  },
+  {
+    id: 'col-regional-icons',
+    slug: 'across-india-icons',
+    name: 'Regional Icons Across India',
+    description: 'From Rajasthani embers and Andhra moong crepes to Kolkata sweets and Hyderabadi dum pots.',
+    coverImage: '/images/foods/dal-baati-churma.jpg',
+    foodIds: ['hyderabadi-biryani', 'dal-baati-churma', 'pesarattu', 'rasgulla', 'dhokla', 'bisi-bele-bath'],
+    tag: 'Pan-India',
+  },
+  {
+    id: 'col-try-this-month',
+    slug: 'foods-to-try-this-month',
+    name: 'Foods to Try This Month',
+    description: 'Curated regional dishes bridging comforting everyday staples and bold discoveries.',
+    coverImage: '/images/foods/chettinad-chicken.jpg',
+    foodIds: ['chettinad-chicken', 'hyderabadi-biryani', 'tamarind-rice', 'pesarattu', 'dal-baati-churma', 'bisi-bele-bath'],
+    tag: 'Editor Pick',
+  },
+];
